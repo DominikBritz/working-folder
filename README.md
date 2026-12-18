@@ -1,38 +1,9 @@
+![working-folder — Your second brain should do work, not store notes](assets/hero.png)
+
 # working-folder/
 
-**Your second brain should do work, not store notes.**
-
-One folder of markdown. One `AGENTS.md`. Any coding agent — Claude Code, Codex,
-Gemini. No agent swarm, no framework, no database. Start on your laptop.
-
-```
-working-folder/
-├─ AGENTS.md        ← every agent reads this first
-├─ me.md            ← who you are, what each number means
-├─ goals.md         ← north star → year → this quarter's bets
-├─ dashboard.md     ← current state, rebuilt by the weekly skill
-├─ decisions.md     ← every call gets a prediction + review date
-├─ log.md           ← what happened, append-only
-├─ inbox.md         ← dump everything here
-├─ areas/           ← one folder per area of your life
-├─ wiki/            ← what you've learned, flat
-├─ raw/             ← sources, never edited
-└─ .agents/skills/  ← init, ingest, weekly, decision, lint
-```
-
-## What makes it different
-
-Notes apps store. This folder **works**, and it **grades itself**:
-
-- Every decision gets a prediction and a review date. When the date comes, the
-  agent asks you what happened and marks it **called it** or **missed it**.
-- **State vs events:** state pages are overwritten, event logs are only
-  appended. That one rule keeps an AI-maintained folder legible for years.
-- Sources go into `raw/`, the agent turns them into linked notes in `wiki/`.
-
-It stands on two ideas worth reading: Andrej Karpathy's *LLM wiki* (the model
-maintains your knowledge) and Jake Van Clief's *ICM* (folders are the
-workflow). The working folder adds the loop that checks whether you were right.
+One folder of markdown. One `AGENTS.md`. Any coding agent — Claude Code, Codex, Gemini.
+No agent swarm, no database, no paywall. Everything is open source under MIT.
 
 ## Start in 3 minutes
 
@@ -42,31 +13,55 @@ cd my-brain
 claude        # or: codex, gemini — anything that reads AGENTS.md
 ```
 
-Then say: *"Run `init`."* (Or *"Read AGENTS.md and help me fill in me.md and goals.md."*)
+Then say: **`Run init.`**
 
-Included skills (`.agents/skills/`, symlinked for `.claude/skills/`):
+Your agent interviews you in 5 short rounds and fills in `me.md`, `goals.md`, and `areas/`.
 
-- **`init`** — 5-round setup interview that fills in `me.md`, `goals.md`, and `areas/`.
-- **`ingest`** — turns a source in `raw/` into a cross-linked note in `wiki/`.
-- **`weekly`** — empties `inbox.md`, reviews overdue dates, rebuilds `dashboard.md`, and logs the week.
-- **`decision`** — logs a decision with a prediction and review date, or grades due calls (`called it` / `missed it` / `overtaken`).
-- **`lint`** — health-checks the folder for contradictions, orphan notes, stale areas, and overdue reviews.
+## How it works
 
-The example area `areas/side-project/` shows one decision played all the way
-through — prediction, review, outcome. Delete it once you've seen how it works.
+![How the working folder runs](assets/how-it-works.png)
 
-## Live: the x-experiment
+Five built-in skills in `.agents/skills/` (symlinked to `.claude/skills/`):
 
-`areas/x-experiment/` is not an example. It's a real 90-day experiment, run in
-this exact format and updated every week: can a folder like this one build an
-audience and a brand on X? Real predictions, real numbers, including the misses.
-Follow along on X: [@dominikbritz](https://x.com/dominikbritz).
+| Skill | What it does |
+|---|---|
+| `init` | 5-round interview to set up your areas, constraints, metrics, and bets |
+| `ingest` | Turns a raw source in `raw/` into a cross-linked note in `wiki/` |
+| `decision` | Logs a call with a prediction + review date, and grades it **called it** / **missed it** |
+| `weekly` | Empties `inbox.md`, reviews due dates, rebuilds `dashboard.md`, logs the week |
+| `lint` | Catches contradictions, orphan notes, stale areas, and overdue reviews |
 
-## Everything is here
+## The one rule: State vs. Events
 
-There is no paid kit, no waitlist, and no pro tier. Every file and skill in the
-system lives in this repo under the MIT license.
+![The one rule that stops AI rot — State vs Events](assets/state-vs-events.png)
+
+<details>
+<summary>Folder structure (7 root files, 4 folders)</summary>
+
+```
+working-folder/
+├─ AGENTS.md        ← every agent reads this first
+├─ me.md            ← who you are, constraints, metrics
+├─ goals.md         ← north star → year → max 3 quarterly bets
+├─ dashboard.md     ← current state, rebuilt by weekly
+├─ decisions.md     ← every call gets a prediction + review date
+├─ log.md           ← append-only timeline
+├─ inbox.md         ← 1-line capture, emptied weekly
+├─ areas/           ← one folder per active area
+├─ wiki/            ← flat, cross-linked notes
+├─ raw/             ← original sources, never edited
+└─ .agents/skills/  ← init, ingest, decision, weekly, lint
+```
+
+</details>
+
+## Examples inside this repo
+
+- **`areas/side-project/`** — one complete decision played all the way through (prediction → review → outcome). Delete once you've seen it.
+- **`areas/x-experiment/`** — a real 90-day experiment run in public and updated every week, misses included. Follow on X: [@dominikbritz](https://x.com/dominikbritz).
+
+Built on Andrej Karpathy's *LLM wiki* and Jake Van Clief's *ICM* — with the feedback loop that checks whether you were right.
 
 ## License
 
-MIT
+MIT — no paid tier, no waitlist. Everything lives here.
