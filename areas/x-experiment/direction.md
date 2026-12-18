@@ -1,39 +1,40 @@
 ---
 title: "x-experiment — direction"
 type: state
-updated: 2026-12-13
+updated: 2026-12-18
 ---
 
 # x-experiment — direction
 
-**This is real, not an example.** A 90-day experiment run in this exact format: can a working folder grow an audience on X and sell a product? Updated every week, misses included. Follow along: [@dominikbritz](https://x.com/dominikbritz).
+**This is real, not an example.** A 90-day experiment run in this exact format: can a working folder grow an audience and build a brand on X? Updated every week, misses included. Follow along: [@dominikbritz](https://x.com/dominikbritz).
 
 Day 1 = 2026-12-13. Day 90 = 2027-03-12.
 
 ## The bet
 
-Posting about a second brain that does work — one folder, any agent, predictions included — grows an audience that wants the Working Folder Kit.
+Posting about a second brain that does work — one folder, any agent, predictions included — builds a brand around **The Working Folder**, grows this repo, and works toward X Original Content Rewards.
+
+_Revised 2026-12-18 (day 6):_ Originally this experiment included a paid $29 "Working Folder Kit" with a waitlist and pre-orders from day 31. Dropped — everything now lives open-source in this repo under MIT.
 
 ## Numbers
 
-Owns: Follower growth, Waitlist, Pre-orders, Repo stars (defined in [me.md](../../me.md)).
+Owns: Follower growth, Repo stars (defined in [me.md](../../me.md)).
 
-| Week | Date | Followers | Waitlist | Pre-orders | Stars |
-|---|---|---|---|---|---|
-| 0 | 2026-12-13 | 2 | 0 | 0 | 0 |
+| Week | Date | Followers | Stars |
+|---|---|---|---|
+| 0 | 2026-12-13 | 2 | 0 |
 
 ## Checkpoints
 
 | Day | Date | What gets decided |
 |---|---|---|
+| 15 | 2026-12-27 | First read on reach and engagement |
 | 30 | 2027-01-11 | < +150 followers and no post above 10K views → change the angle, don't quit |
-| 31 | 2027-01-12 | Kit pre-orders open |
-| 60 | 2027-02-10 | ≥ 3 pre-orders → build it. Fewer with ≥ 100 visitors on the offer page → no product |
 | 90 | 2027-03-12 | Read the experiment: continue, change, or stop |
 
 ## How it runs
 
-5 posts a day, up to 30 replies that add something, no automated posting. Every week one "called it / missed it" post from this folder.
+5 posts a day, up to 30 replies that add something. Every week one "called it / missed it" post from this folder.
 
 ## What works / what's dead
 

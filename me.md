@@ -31,6 +31,4 @@ The only place numbers are defined. Areas name the ones they own; they never red
 |---|---|---|---|---|---|---|
 | Subscribers | side-project | _Example:_ newsletter subscribers at month end | newsletter tool | +10 %/month | 0–10 % | < 0 % |
 | Follower growth | x-experiment | X followers today − 2 (day 1, 2026-12-13) | X profile | ≥ +750 by day 90 | +300–749 | < +300 |
-| Waitlist | x-experiment | Confirmed emails on the Kit waitlist | waitlist database | ≥ 50 by day 90 | 20–49 | < 20 |
-| Pre-orders | x-experiment | Paid, not refunded Kit pre-orders | payment provider | ≥ 5 by day 90 | 3–4 | < 3 |
 | Repo stars | x-experiment | GitHub stars on this repo | GitHub API | ≥ 75 by day 90 | 25–74 | < 25 |

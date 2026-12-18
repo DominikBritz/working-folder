@@ -11,20 +11,21 @@ Codex, Gemini, …) — do the filing, the synthesis, and the bookkeeping.
 
 ## The files
 
-Six root pages and four folders. That's the whole system. Resist adding more.
+Seven root pages and four folders. That's the whole system. Resist adding more.
 
 | Path | What it is |
 |---|---|
 | `AGENTS.md` | This file. How the system works and how I work. `CLAUDE.md` only imports it. |
 | `me.md` | Who you are, your areas, your constraints, and what every number means. Slow-moving. |
 | `goals.md` | North star per area → this year → this quarter's bets. One page, because the areas compete for the same hours. |
+| `dashboard.md` | Current state. Derived by `weekly`, never hand-authored. The one page to open. |
 | `decisions.md` | Append-only. Every decision has a prediction and a review date. |
 | `log.md` | Append-only timeline of everything that happened. |
 | `inbox.md` | Frictionless capture. Emptied weekly. |
 | `areas/` | One folder per area you actually work on. See below. |
 | `wiki/` | Flat folder of what you've learned: people, sources, playbooks. No subfolders. Tags carry the area. |
 | `raw/` | Source documents (articles, transcripts, exports). **Immutable.** |
-| `.agents/skills/` | Repeatable workflows you invoke by name. `.claude/skills` points here. |
+| `.agents/skills/` | Repeatable workflows (`init`, `ingest`, `weekly`, `decision`, `lint`). `.claude/skills` points here. |
 
 ## The one rule that keeps this from rotting
 
@@ -67,8 +68,8 @@ the numbers it owns; it never redefines them.
 - Plain relative markdown links. Works in any editor, Obsidian included.
 - A new source contradicts an old claim? Note it inline ("as of X this was
   true; Y revises it to Z") and flag it in the log entry.
-- `log.md` header: `## [YYYY-MM-DD] type | Title`, `type` ∈ `capture`,
-  `ingest`, `weekly`, `decision`, `experiment`.
+- `log.md` header: `## [YYYY-MM-DD] type | Title`, `type` ∈ `init`, `capture`,
+  `ingest`, `weekly`, `decision`, `experiment`, `lint`.
 
 ### Decision format (`decisions.md`)
 
@@ -97,24 +98,33 @@ the numbers it owns; it never redefines them.
 
 ## Operations
 
+### Setup
+Run the `init` skill once to interview you and fill in `me.md`, `goals.md`, and
+`areas/`.
+
 ### Capture
-Anything goes into `inbox.md` — one line is enough. I file it later.
+Anything goes into `inbox.md` — one line is enough. `weekly` files it later.
 
 ### Ingest
 Run the `ingest` skill: a file in `raw/` becomes a note in `wiki/`, linked both
 ways, and the source is marked processed.
 
 ### Decide
-When you make a real call ("we're doing X because Y"), I append it to
-`decisions.md` with **Expect** and **Review on** — neither is optional — and log
-it. A decision without a prediction can't be wrong, so it can't teach you
-anything.
+Run the `decision` skill when you make a real call ("we're doing X because Y"):
+append it to `decisions.md` with **Expect** and **Review on** — neither is
+optional — and log it. A decision without a prediction can't be wrong, so it
+can't teach you anything.
 
-### Review
-When a review or read-on date has passed, I fill in the outcome with you,
-mark it **called it** or **missed it**, and move what we learned into the
-area's `direction.md`. This is the step that makes the folder worth having;
-skip it and it becomes a diary.
+### Weekly
+Run the `weekly` skill once a week: empty `inbox.md`, grade overdue decisions
+and experiments (**called it** / **missed it** / **overtaken**), check each area
+against `goals.md`, rebuild `dashboard.md`, and append a `weekly` entry to
+`log.md`. This is the step that makes the folder worth having; skip it and it
+becomes a diary.
+
+### Lint
+Run the `lint` skill periodically to catch contradictions, orphan notes,
+stalled bets, undefined metrics, and overdue review dates.
 
 ## Rules for how I work
 
