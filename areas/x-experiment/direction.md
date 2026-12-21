@@ -23,6 +23,7 @@ Owns: Follower growth, Repo stars (defined in [me.md](../../me.md)).
 | Week | Date | Followers | Stars |
 |---|---|---|---|
 | 0 | 2026-12-13 | 2 | 0 |
+| 1 | 2026-12-20 | 3 | 0 |
 
 ## Checkpoints
 
@@ -31,7 +32,6 @@ Owns: Follower growth, Repo stars (defined in [me.md](../../me.md)).
 | 15 | 2026-12-27 | First read on reach and engagement |
 | 30 | 2027-01-11 | < +150 followers and no post above 10K views → change the angle, don't quit |
 | 90 | 2027-03-12 | Read the experiment: continue, change, or stop |
-| 1 | 2026-12-20 | 3 | 0 |
 
 ## How it runs
 
