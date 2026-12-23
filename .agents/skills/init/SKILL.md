@@ -77,8 +77,8 @@ Only after the interview. Fill in, in this order:
 2. **`goals.md`** — north star per area, this year, and max three quarterly bets
    with concrete success criteria, dates, status, and 2–3 next steps.
 3. **`areas/<area>/`** — `direction.md` for each active area; `experiments.md`
-   only where tests are actually run. Offer to delete `areas/side-project/` and
-   `areas/x-experiment/` if they want a clean slate.
+   only where tests are actually run. Offer to delete `areas/side-project/` if they want
+   a clean slate.
 4. **`AGENTS.md`** — add any working rules from round 5 and keep the schema in
    sync with the folder.
 5. **`log.md`** — append `## [YYYY-MM-DD] init | Working folder initialized` with

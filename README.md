@@ -68,7 +68,6 @@ working-folder/
 ## Proof, not promises
 
 - **`areas/side-project/`** — a 2-minute example of one decision from prediction to outcome. Delete it when you start.
-- **`areas/x-experiment/`** — a real 90-day experiment run in public from day 1 (2 followers), updated every week with real numbers and misses. Follow on X: [@dominikbritz](https://x.com/dominikbritz).
 
 ## License
 
